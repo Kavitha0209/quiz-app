@@ -1,0 +1,89 @@
+/* General page setup */
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f7fa;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 20px;
+  min-height: 100vh;
+}
+
+/* App container */
+#app {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  padding: 20px;
+  width: 100%;
+  max-width: 600px;
+}
+
+/* Question text */
+.q {
+  font-size: 1.2rem;
+  margin-bottom: 15px;
+}
+
+/* Options */
+ul {
+  list-style: none;
+  padding: 0;
+}
+li {
+  margin: 8px 0;
+}
+button.option {
+  width: 100%;
+  padding: 10px;
+  font-size: 1rem;
+  border: 2px solid #ccc;
+  border-radius: 8px;
+  background: #fff;
+  cursor: pointer;
+  transition: background 0.2s, border 0.2s;
+}
+button.option:hover {
+  border-color: #007bff;
+  background: #f0f8ff;
+}
+
+/* Feedback */
+#feedback {
+  margin-top: 10px;
+  font-weight: bold;
+}
+.correct {
+  color: green;
+}
+.wrong {
+  color: red;
+}
+
+/* Timer + score display */
+.status {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+  font-size: 0.9rem;
+}
+
+/* Results */
+.results {
+  text-align: center;
+}
+.results h2 {
+  margin-bottom: 10px;
+}
+button.action {
+  padding: 10px 20px;
+  margin: 10px;
+  border: none;
+  border-radius: 8px;
+  background: #007bff;
+  color: white;
+  cursor: pointer;
+}
+button.action:hover {
+  background: #0056b3;
+}
